@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# SQLite database files (created at runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+
+job-tracker.db
